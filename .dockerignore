@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Git
+.git/
+.gitignore
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker
+docker-compose.yml
+
+# Testing
+.pytest_cache/
+
+# Local Mongo data
+mongo_data/
+
+# Build artifacts
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.swp
